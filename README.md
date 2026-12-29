@@ -15,6 +15,7 @@ Before data, I spent 12+ years in clinical research and non-profit programme man
 | [Spotify-Analysis](link) | [One line: what you analysed, e.g. what drives track popularity or listening patterns] | [Python / SQL / Power BI] |
 | [Customer-Retention-Classification-Challenge](link) | Predicts which customers are likely to leave so they can be targeted early | Python, scikit-learn |
 | [RAG-Document-Assistant](link) | Lets you ask questions about PDFs and get answers grounded in the document | Python, Streamlit |
+| [car-financing-risk](https://github.com/pritha-analytics/car-financing-risk) | Assesses credit risk in car financing to show which loans are more likely to default | Python |
 
 
 ## Hackathons
